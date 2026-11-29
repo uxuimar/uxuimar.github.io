@@ -1,0 +1,61 @@
+/* Language selector — uses the existing portfolio palette. */
+.language-switch[hidden] { display: none !important; }
+.language-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 3px;
+  gap: 2px;
+  border: 1px solid var(--color-border, #e1d7ef);
+  border-radius: 999px;
+  background: #f3eefb;
+}
+.language-switch-option {
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  min-height: 34px;
+  padding: 0 7px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #514365;
+  font: inherit;
+  font-size: .75rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--transition-ui, 220ms ease), color var(--transition-ui, 220ms ease);
+}
+.language-switch-option[aria-pressed="true"] { background: var(--color-violet, #7824f6); color: #fff; }
+.language-switch-option:hover:not([aria-pressed="true"]) { background: #e8dcfa; }
+.language-switch-option:focus-visible { outline: 2px solid #7824f6; outline-offset: 3px; }
+.language-switch-option:disabled { cursor: wait; opacity: .75; }
+.portfolio-navbar > .container { column-gap: .5rem; }
+@media (min-width: 992px) {
+  .portfolio-navbar .language-switch { order: 3; margin-left: .65rem; }
+  .portfolio-navbar .navbar-collapse { order: 2; }
+}
+@media (max-width: 991.98px) {
+  .portfolio-navbar .brand-lockup { flex: 1 1 0; min-width: 0; margin-right: 0; white-space: normal; }
+  .portfolio-navbar .language-switch { margin-left: auto; }
+  .portfolio-navbar .navbar-toggler { flex: 0 0 auto; padding-inline: .35rem; }
+  .portfolio-navbar .navbar-collapse { flex-basis: 100%; }
+  .portfolio-navbar .portfolio-menu { align-items: flex-start !important; padding: .9rem 0 .25rem; }
+  .portfolio-navbar .portfolio-menu .nav-link { display: inline-block; }
+}
+@media (max-width: 420px) {
+  .portfolio-navbar > .container { column-gap: .3rem; }
+  .portfolio-navbar .brand-role { letter-spacing: .065em; line-height: 1.2; }
+  .language-switch-option { min-width: 32px; min-height: 34px; padding-inline: 5px; }
+}
+@media (prefers-reduced-motion: reduce) { .language-switch-option { transition: none; } }
+
+/* Case studies: responsive table labels inherit the selected document language. */
+@media (max-width: 575.98px) {
+html[lang="es"] .case-benchmark-table td:nth-child(1)::before { content: "Fortalezas" !important; }
+html[lang="es"] .case-benchmark-table td:nth-child(2)::before { content: "Debilidades" !important; }
+html[lang="es"] .case-testing-table td:nth-child(1)::before { content: "Qué funcionó"; }
+html[lang="es"] .case-testing-table td:nth-child(2)::before { content: "Qué no funcionó"; }
+html[lang="es"] .case-testing-table td:nth-child(3)::before { content: "Mejoras aplicadas"; }
+}
