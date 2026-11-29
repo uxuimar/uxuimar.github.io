@@ -73,15 +73,17 @@
     rememberSelection();
   };
 
+  const translate = (key, fallback, variables) => window.portfolioI18n?.t(key, variables) || fallback;
+
   const renderDots = () => {
     dotsContainer.innerHTML = '';
 
     visibleSlides.forEach((slide, index) => {
-      const title = slide.querySelector('h3')?.textContent?.trim() || `Project ${index + 1}`;
+      const title = slide.querySelector('h3')?.textContent?.trim() || translate('carousel.project', `Project ${index + 1}`, { number: index + 1 });
       const dot = document.createElement('button');
       dot.type = 'button';
       dot.className = 'carousel-dot';
-      dot.setAttribute('aria-label', `Go to ${title}`);
+      dot.setAttribute('aria-label', translate('carousel.goTo', `Go to ${title}`, { title }));
       dot.addEventListener('click', () => setActiveSlide(index));
       dotsContainer.appendChild(dot);
     });
@@ -110,6 +112,15 @@
     renderDots();
     setActiveSlide(index);
   };
+
+  document.addEventListener('portfolio:languagechange', () => {
+    // Update existing dots in place, preserving focus and selected project.
+    Array.from(dotsContainer.children).forEach((dot, index) => {
+      const title = visibleSlides[index]?.querySelector('h3')?.textContent?.trim() ||
+        translate('carousel.project', `Project ${index + 1}`, { number: index + 1 });
+      dot.setAttribute('aria-label', translate('carousel.goTo', `Go to ${title}`, { title }));
+    });
+  });
 
   prevButton.addEventListener('click', () => setActiveSlide(activeIndex - 1));
   nextButton.addEventListener('click', () => setActiveSlide(activeIndex + 1));

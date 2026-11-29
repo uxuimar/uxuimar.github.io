@@ -14,21 +14,27 @@
 <link href="img/favicon.png" rel="shortcut icon"/>
 <link href="css/style.css" rel="stylesheet"/>
 <link href="css/case-study.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/language-switch.css">
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/9ac0252936.js"></script>
 </head>
 <body class="case-page" id="body" style="--project-accent: #d7f3b8;">
 <header id="top">
-<nav class="navbar navbar-expand-md fixed-top portfolio-navbar">
+<nav class="navbar navbar-expand-lg fixed-top portfolio-navbar" aria-label="Main navigation">
 <div class="container">
 <a aria-label="Go to portfolio home" class="brand-lockup" href="index.html#top">
 <span class="brand-name">Maryoris Sofia Martinez</span>
 <span class="brand-role">UX/UI Designer / Developer</span>
 </a>
+<div class="language-switch" role="group" aria-label="Portfolio language" data-i18n-aria-label="switch.label" hidden>
+            <button type="button" class="language-switch-option" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+            <button type="button" class="language-switch-option" data-language="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
+          </div>
+          <span class="visually-hidden" role="status" id="language-status"></span>
 <button aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler text-dark" data-bs-target="#navbarCollapse" data-bs-toggle="collapse" type="button">
 <span class="navbar-toggler-icon"></span>
 </button>
 <div class="navbar-collapse collapse" id="navbarCollapse">
-<ul class="navbar-nav portfolio-menu ms-md-auto align-items-md-center mt-3 mt-md-0">
+<ul class="navbar-nav portfolio-menu ms-auto align-items-lg-center">
 <li class="nav-item"><a class="nav-link" href="index.html#top">Home</a></li>
 <li class="nav-item"><a class="nav-link" href="index.html#works">Works</a></li>
 <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
@@ -470,5 +476,6 @@
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="js/case-study.js"></script>
+<script src="js/i18n.js"></script>
 </body>
 </html>

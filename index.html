@@ -3,35 +3,42 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portfolio of Maryoris Sofia Martinez, UX/UI Designer focused on digital products, usability, research and front-end development.">
+    <meta name="description" content="Portfolio of Maryoris Sofia Martinez, UX/UI Designer focused on digital products, usability, research and front-end development." data-i18n-content="meta.description">
     <title>Maryoris Martinez - UX/UI Designer</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/language-switch.css">
     <link rel="shortcut icon" href="img/favicon.png">
     <script src="https://kit.fontawesome.com/9ac0252936.js" crossorigin="anonymous"></script>
   </head>
 
   <body id="top">
     <header class="site-header">
-      <nav class="navbar navbar-expand-md fixed-top portfolio-navbar" aria-label="Main navigation">
+      <nav class="navbar navbar-expand-lg fixed-top portfolio-navbar" aria-label="Main navigation" data-i18n-aria-label="nav.label">
         <div class="container">
-          <a class="navbar-brand brand-lockup" href="#top" aria-label="Maryoris Martinez home">
+          <a class="navbar-brand brand-lockup" href="#top" aria-label="Maryoris Martinez home" data-i18n-aria-label="nav.homeLabel">
             <span class="brand-name">Maryoris Sofia Martinez</span>
             <span class="brand-role">UX/UI Designer / Developer</span>
           </a>
 
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <div class="language-switch" role="group" aria-label="Portfolio language" data-i18n-aria-label="switch.label" hidden>
+            <button type="button" class="language-switch-option" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+            <button type="button" class="language-switch-option" data-language="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
+          </div>
+          <span class="visually-hidden" role="status" id="language-status"></span>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria-label="nav.toggle">
             <span class="navbar-toggler-icon"></span>
           </button>
 
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav ms-auto align-items-md-center portfolio-menu">
-              <li class="nav-item"><a class="nav-link" href="#top">Home</a></li>
-              <li class="nav-item"><a class="nav-link" href="#works">Works</a></li>
-              <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <ul class="navbar-nav ms-auto align-items-lg-center portfolio-menu">
+              <li class="nav-item"><a class="nav-link" href="#top" data-i18n="nav.home">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#works" data-i18n="nav.works">Works</a></li>
+              <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
           </div>
         </div>
@@ -46,15 +53,15 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             
-            <h1 id="hero-title" class="hero-title">
-              Designing digital products with <span>clarity, efficiency and usability</span>
+            <h1 id="hero-title" class="hero-title" data-i18n-leading="hero.titleLead">
+              Designing digital products with <span data-i18n="hero.titleAccent">clarity, efficiency and usability</span>
             </h1>
-            <p class="hero-description">
+            <p class="hero-description" data-i18n="hero.description">
               I create user-centered interfaces by combining research, visual design, interaction patterns and a practical understanding of development.
             </p>
-            <div class="hero-actions" aria-label="Primary actions">
-              <a class="btn btn-primary portfolio-btn" href="#works">View projects</a>
-              <a class="btn btn-outline-dark portfolio-btn" href="#contact">Contact me</a>
+            <div class="hero-actions" aria-label="Primary actions" data-i18n-aria-label="hero.actions">
+              <a class="btn btn-primary portfolio-btn" href="#works" data-i18n="hero.projects">View projects</a>
+              <a class="btn btn-outline-dark portfolio-btn" href="#contact" data-i18n="hero.contact">Contact me</a>
             </div>
           </div>
 
@@ -78,7 +85,7 @@
           </div>
         </div>
 
-        <a href="#works" class="scroll-cue" aria-label="Go to works section">
+        <a href="#works" class="scroll-cue" aria-label="Go to works section" data-i18n-aria-label="hero.scroll">
           <i class="bi bi-arrow-down"></i>
         </a>
       </section>
@@ -86,20 +93,20 @@
       <section class="works-section section-reveal" id="works" aria-labelledby="works-title">
         <div class="container">
           <div class="section-heading text-center">
-            <p class="section-kicker">Selected work</p>
-            <h2 id="works-title">Works</h2>
-            <p>
+            <p class="section-kicker" data-i18n="works.kicker">Selected work</p>
+            <h2 id="works-title" data-i18n="nav.works">Works</h2>
+            <p data-i18n="works.description">
               Digital products focused on user experience, usability, accessibility, research and functional execution across UX/UI and development projects.
             </p>
           </div>
 
-          <div class="project-filter" role="tablist" aria-label="Project category filter">
-            <button class="filter-btn active" type="button" data-project-filter="ux" role="tab" aria-selected="true">UX/UI projects</button>
-            <button class="filter-btn" type="button" data-project-filter="dev" role="tab" aria-selected="false">Development projects</button>
+          <div class="project-filter" role="tablist" aria-label="Project category filter" data-i18n-aria-label="filter.label">
+            <button class="filter-btn active" type="button" data-project-filter="ux" role="tab" aria-selected="true" data-i18n="filter.ux">UX/UI projects</button>
+            <button class="filter-btn" type="button" data-project-filter="dev" role="tab" aria-selected="false" data-i18n="filter.dev">Development projects</button>
           </div>
 
           <div class="project-carousel" data-carousel>
-            <button class="carousel-arrow carousel-arrow-prev" type="button" data-carousel-prev aria-label="Previous project">
+            <button class="carousel-arrow carousel-arrow-prev" type="button" data-carousel-prev aria-label="Previous project" data-i18n-aria-label="carousel.prev">
               <i class="bi bi-arrow-left"></i>
             </button>
 
@@ -108,20 +115,20 @@
                 <!-- Value Delivery — original conceptual UX preview -->
                 <article class="project-card" data-category="ux">
                   <div class="project-media gradient-violet project-media-ux">
-                    <div class="ux-preview-stack" aria-label="Engagement, Fidelity and Loyalty — conceptual UX pillars">
+                    <div class="ux-preview-stack" aria-label="Engagement, Fidelity and Loyalty — conceptual UX pillars" data-i18n-aria-label="value.label">
                       <div class="ux-preview-card ux-preview-card--engagement">
                         <span class="ux-preview-symbol" aria-hidden="true"><i class="bi bi-chat-dots"></i></span>
-                        <span class="ux-preview-copy"><strong>Engagement</strong><small>Meaningful interactions</small></span>
+                        <span class="ux-preview-copy"><strong>Engagement</strong><small data-i18n="value.engagement">Meaningful interactions</small></span>
                         <span class="ux-preview-step" aria-hidden="true">01</span>
                       </div>
                       <div class="ux-preview-card ux-preview-card--fidelity">
                         <span class="ux-preview-symbol" aria-hidden="true"><i class="bi bi-link-45deg"></i></span>
-                        <span class="ux-preview-copy"><strong>Fidelity</strong><small>Building lasting connections</small></span>
+                        <span class="ux-preview-copy"><strong>Fidelity</strong><small data-i18n="value.fidelity">Building lasting connections</small></span>
                         <span class="ux-preview-step" aria-hidden="true">02</span>
                       </div>
                       <div class="ux-preview-card ux-preview-card--loyalty">
                         <span class="ux-preview-symbol" aria-hidden="true"><i class="bi bi-heart"></i></span>
-                        <span class="ux-preview-copy"><strong>Loyalty</strong><small>Value beyond one interaction</small></span>
+                        <span class="ux-preview-copy"><strong>Loyalty</strong><small data-i18n="value.loyalty">Value beyond one interaction</small></span>
                         <span class="ux-preview-step" aria-hidden="true">03</span>
                       </div>
                     </div>
@@ -129,150 +136,150 @@
                   <div class="project-content">
                     <span class="project-type">UX Strategy</span>
                     <h3>Value Delivery</h3>
-                    <p>Creating meaningful value through engagement, fidelity and loyalty experiences.</p>
-                    <a class="project-link" href="Case-Study-New-UX.html">View project <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                    <p data-i18n="value.description">Creating meaningful value through engagement, fidelity and loyalty experiences.</p>
+                    <a class="project-link" href="Case-Study-New-UX.html" data-i18n-leading="project.link">View project <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="ux">
                   <div class="project-media gradient-pink">
-                    <img src="img/cellphone-5473878_960_720.png" alt="Cremolatti mobile app preview">
+                    <img src="img/cellphone-5473878_960_720.png" alt="Cremolatti mobile app preview" data-i18n-alt="cremolatti.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">UX/UI · 2021</span>
                     <h3>Cremolatti</h3>
-                    <p>Mobile app to buy products.</p>
-                    <a class="project-link" href="Case-Study-Cremolatti.html">View project <i class="bi bi-arrow-up-right"></i></a>
+                    <p data-i18n="cremolatti.description">Mobile app to buy products.</p>
+                    <a class="project-link" href="Case-Study-Cremolatti.html" data-i18n-leading="project.link">View project <i class="bi bi-arrow-up-right"></i></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="ux">
                   <div class="project-media gradient-green">
-                    <img src="img/screen-2-5473878_.png" alt="Confidential web app preview">
+                    <img src="img/screen-2-5473878_.png" alt="Confidential web app preview" data-i18n-alt="confidential.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">UX/UI · 2020</span>
                     <h3>Confidential</h3>
-                    <p>Web app status for services.</p>
-                    <a class="project-link" href="Case-Study-Confidential.html">View project <i class="bi bi-arrow-up-right"></i></a>
+                    <p data-i18n="confidential.description">Web app status for services.</p>
+                    <a class="project-link" href="Case-Study-Confidential.html" data-i18n-leading="project.link">View project <i class="bi bi-arrow-up-right"></i></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="ux">
                   <div class="project-media gradient-blue">
-                    <img src="img/cellphone-2-5473878_960_720.png" alt="K&K Insurance mobile app preview">
+                    <img src="img/cellphone-2-5473878_960_720.png" alt="K&K Insurance mobile app preview" data-i18n-alt="insurance.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">UX/UI · 2021</span>
                     <h3>K&amp;K Insurance</h3>
-                    <p>Mobile app to services.</p>
-                    <a class="project-link" href="Case-Study-K&KInsurance.html">View project <i class="bi bi-arrow-up-right"></i></a>
+                    <p data-i18n="insurance.description">Mobile app to services.</p>
+                    <a class="project-link" href="Case-Study-K&KInsurance.html" data-i18n-leading="project.link">View project <i class="bi bi-arrow-up-right"></i></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="ux">
                   <div class="project-media gradient-violet">
-                    <img src="img/cellphone-3-5473878_960_720.png" alt="All Community web app preview">
+                    <img src="img/cellphone-3-5473878_960_720.png" alt="All Community web app preview" data-i18n-alt="community.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">UX/UI · 2021</span>
                     <h3>All Community</h3>
-                    <p>Web app.</p>
-                    <a class="project-link" href="Case-Study-AllCommunity.html">View project <i class="bi bi-arrow-up-right"></i></a>
+                    <p data-i18n="community.description">Web app.</p>
+                    <a class="project-link" href="Case-Study-AllCommunity.html" data-i18n-leading="project.link">View project <i class="bi bi-arrow-up-right"></i></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="ux">
                   <div class="project-media gradient-yellow">
-                    <img src="img/packaging-721.png" alt="Bombón Gelato packaging preview">
+                    <img src="img/packaging-721.png" alt="Bombón Gelato packaging preview" data-i18n-alt="bombon.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">Branding · 2014</span>
                     <h3>Bombón Gelato</h3>
-                    <p>Packaging prototype.</p>
-                    <a class="project-link" href="Case-Study-BombonGelato.html">View project <i class="bi bi-arrow-up-right"></i></a>
+                    <p data-i18n="bombon.description">Packaging prototype.</p>
+                    <a class="project-link" href="Case-Study-BombonGelato.html" data-i18n-leading="project.link">View project <i class="bi bi-arrow-up-right"></i></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="ux">
                   <div class="project-media gradient-warm">
-                    <img src="img/img-7-timerfood.png" alt="Timerfood mobile app preview">
+                    <img src="img/img-7-timerfood.png" alt="Timerfood mobile app preview" data-i18n-alt="timerfood.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">UX/UI · 2023</span>
                     <h3>Timerfood</h3>
-                    <p>Mobile app for food planning.</p>
-                    <a class="project-link" href="Case-Study-Timerfood.html">View project <i class="bi bi-arrow-up-right"></i></a>
+                    <p data-i18n="timerfood.description">Mobile app for food planning.</p>
+                    <a class="project-link" href="Case-Study-Timerfood.html" data-i18n-leading="project.link">View project <i class="bi bi-arrow-up-right"></i></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="dev">
                   <div class="project-media gradient-violet">
-                    <img src="img/screen-2-01_dev.png" alt="Web Design project preview">
+                    <img src="img/screen-2-01_dev.png" alt="Web Design project preview" data-i18n-alt="web.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">Development · 2024</span>
                     <h3>Web Design</h3>
-                    <p>Layout with HTML &amp; CSS.</p>
-                    <a class="project-link" href="Case-Study-Web-Design.html">View project <span class="project-badge">New</span></a>
+                    <p data-i18n="web.description">Layout with HTML &amp; CSS.</p>
+                    <a class="project-link" href="Case-Study-Web-Design.html" data-i18n-leading="project.link">View project <span class="project-badge" data-i18n="project.new">New</span></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="dev">
                   <div class="project-media gradient-blue">
-                    <img src="img/screen-2-02_dev.png" alt="Weather App project preview">
+                    <img src="img/screen-2-02_dev.png" alt="Weather App project preview" data-i18n-alt="weather.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">Development · 2025</span>
                     <h3>Weather App</h3>
-                    <p>Web app made with React.js.</p>
-                    <a class="project-link" href="Case-Study-Weather.html">View project <span class="project-badge">New</span></a>
+                    <p data-i18n="weather.description">Web app made with React.js.</p>
+                    <a class="project-link" href="Case-Study-Weather.html" data-i18n-leading="project.link">View project <span class="project-badge" data-i18n="project.new">New</span></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="dev">
                   <div class="project-media gradient-green">
-                    <img src="img/screen-2-03_dev.png" alt="Movie App project preview">
+                    <img src="img/screen-2-03_dev.png" alt="Movie App project preview" data-i18n-alt="movies.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">Development · 2024</span>
                     <h3>Movie App</h3>
-                    <p>Web search app with React.js.</p>
-                    <a class="project-link" href="Case-App-Movies.html">View project <span class="project-badge">New</span></a>
+                    <p data-i18n="movies.description">Web search app with React.js.</p>
+                    <a class="project-link" href="Case-App-Movies.html" data-i18n-leading="project.link">View project <span class="project-badge" data-i18n="project.new">New</span></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="dev">
                   <div class="project-media gradient-pink">
-                    <img src="img/screen-2-04_dev.png" alt="Shopping Cart project preview">
+                    <img src="img/screen-2-04_dev.png" alt="Shopping Cart project preview" data-i18n-alt="cart.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">Development · 2024</span>
                     <h3>Shopping Cart</h3>
-                    <p>Online store cart built in React.js.</p>
-                    <a class="project-link" href="Case-Study-Shopping-Cart.html">View project <span class="project-badge">New</span></a>
+                    <p data-i18n="cart.description">Online store cart built in React.js.</p>
+                    <a class="project-link" href="Case-Study-Shopping-Cart.html" data-i18n-leading="project.link">View project <span class="project-badge" data-i18n="project.new">New</span></a>
                   </div>
                 </article>
 
                 <article class="project-card" data-category="dev">
                   <div class="project-media gradient-warm">
-                    <img src="img/screen-2-05_dev.png" alt="Form Validation project preview">
+                    <img src="img/screen-2-05_dev.png" alt="Form Validation project preview" data-i18n-alt="form.alt">
                   </div>
                   <div class="project-content">
                     <span class="project-type">Development · 2025</span>
                     <h3>Form Validation</h3>
-                    <p>Using Vanilla JavaScript.</p>
-                    <a class="project-link" href="Case-Form-Validation.html">View project <span class="project-badge">New</span></a>
+                    <p data-i18n="form.description">Using Vanilla JavaScript.</p>
+                    <a class="project-link" href="Case-Form-Validation.html" data-i18n-leading="project.link">View project <span class="project-badge" data-i18n="project.new">New</span></a>
                   </div>
                 </article>
               </div>
             </div>
 
-            <button class="carousel-arrow carousel-arrow-next" type="button" data-carousel-next aria-label="Next project">
+            <button class="carousel-arrow carousel-arrow-next" type="button" data-carousel-next aria-label="Next project" data-i18n-aria-label="carousel.next">
               <i class="bi bi-arrow-right"></i>
             </button>
 
-            <div class="carousel-dots" data-carousel-dots aria-label="Project carousel pagination"></div>
+            <div class="carousel-dots" data-carousel-dots aria-label="Project carousel pagination" data-i18n-aria-label="carousel.dots"></div>
           </div>
         </div>
       </section>
@@ -281,18 +288,18 @@
         <div class="container about-grid">
           <div class="about-visual" aria-hidden="true">
             <div class="about-icon-card">
-              <img src="img/about_me.png" alt="About Maryoris">
+              <img src="img/about_me.png" alt="About Maryoris" data-i18n-alt="about.alt">
             </div>
           </div>
 
           <div class="about-copy">
-            <p class="section-kicker">About</p>
-            <h2 id="about-title">Me</h2>
-            <p>I have lived in Buenos Aires since 2017 to develop my design career, focusing on enhancing my experience and skills.</p>
-            <p>I've always had an affinity for graphics and interactive products.</p>
-            <p>Since 2010, I have been a graphic designer specializing in UX/UI design.</p>
-            <p>I trained as a webmaster to understand the theoretical foundations of this design branch, applying interaction dynamics, user experience, heuristic principles and usability standards.</p>
-            <p>I also earned a Professional Developer certification and a UX/UI Design certification to strengthen my technical understanding and deepen my knowledge of user-centered techniques and methodologies. This combination helps me identify the underlying needs behind user behaviors, consider implementation feasibility, and design intuitive experiences that address real problems.</p>
+            <p class="section-kicker" data-i18n="about.kicker">About</p>
+            <h2 id="about-title" data-i18n="about.title">Me</h2>
+            <p data-i18n="about.p1">I have lived in Buenos Aires since 2017 to develop my design career, focusing on enhancing my experience and skills.</p>
+            <p data-i18n="about.p2">I've always had an affinity for graphics and interactive products.</p>
+            <p data-i18n="about.p3">Since 2010, I have been a graphic designer specializing in UX/UI design.</p>
+            <p data-i18n="about.p4">I trained as a webmaster to understand the theoretical foundations of this design branch, applying interaction dynamics, user experience, heuristic principles and usability standards.</p>
+            <p data-i18n="about.p5">I also earned a Professional Developer certification and a UX/UI Design certification to strengthen my technical understanding and deepen my knowledge of user-centered techniques and methodologies. This combination helps me identify the underlying needs behind user behaviors, consider implementation feasibility, and design intuitive experiences that address real problems.</p>
           </div>
         </div>
       </section>
@@ -301,19 +308,20 @@
     <footer class="site-footer" id="contact">
       <div class="container footer-grid">
         <div>
-          <p class="section-kicker mb-2">Contact</p>
-          <h2>Let’s build thoughtful digital experiences.</h2>
+          <p class="section-kicker mb-2" data-i18n="nav.contact">Contact</p>
+          <h2 data-i18n="footer.title">Let’s build thoughtful digital experiences.</h2>
         </div>
-        <div class="footer-actions" aria-label="Contact links">
-          <a class="social-link" href="https://www.linkedin.com/in/maryoris-martinez-9b9186134" aria-label="LinkedIn profile"><i class="fab fa-linkedin"></i></a>
-          <a class="social-link" href="https://www.behance.net/MaryorisMartinez" aria-label="Behance profile"><i class="fab fa-behance"></i></a>
-          <a class="social-link" href="mailto:maryorism6@gmail.com" aria-label="Send email"><i class="far fa-envelope"></i></a>
-          <a class="back-top" href="#top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+        <div class="footer-actions" aria-label="Contact links" data-i18n-aria-label="footer.links">
+          <a class="social-link" href="https://www.linkedin.com/in/maryoris-martinez-9b9186134" aria-label="LinkedIn profile" data-i18n-aria-label="footer.linkedin"><i class="fab fa-linkedin"></i></a>
+          <a class="social-link" href="https://www.behance.net/MaryorisMartinez" aria-label="Behance profile" data-i18n-aria-label="footer.behance"><i class="fab fa-behance"></i></a>
+          <a class="social-link" href="mailto:maryorism6@gmail.com" aria-label="Send email" data-i18n-aria-label="footer.email"><i class="far fa-envelope"></i></a>
+          <a class="back-top" href="#top" aria-label="Back to top" data-i18n-aria-label="footer.top"><i class="bi bi-arrow-up"></i></a>
         </div>
       </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
     <script src="js/portfolio.js"></script>
+    <script src="js/i18n.js"></script>
   </body>
 </html>

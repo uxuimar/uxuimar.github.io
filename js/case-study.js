@@ -263,6 +263,14 @@ document.addEventListener("DOMContentLoaded", () => {
         modal.append(modalClose, modalImg, modalCaption);
         document.body.append(modal);
         let launchButton = null;
+        document.addEventListener("portfolio:languagechange", () => {
+          if (!modal.open || !launchButton) return;
+          const index = slides.findIndex((slide) => slide.button === launchButton);
+          if (index < 0) return;
+          const slide = slides[index];
+          modalImg.alt = slide.img.alt;
+          modalCaption.textContent = `${index + 1} / ${slides.length} — ${slide.button.parentElement.querySelector("figcaption")?.textContent || slide.label}`;
+        });
         const close = () => modal.close();
         modalClose.addEventListener("click", close);
         modal.addEventListener("click", (event) => { if (event.target === modal) close(); });
@@ -272,7 +280,7 @@ document.addEventListener("DOMContentLoaded", () => {
             launchButton = slide.button;
             modalImg.src = slide.img.currentSrc || slide.img.src;
             modalImg.alt = slide.img.alt;
-            modalCaption.textContent = `${index + 1} / ${slides.length} — ${slide.label}`;
+            modalCaption.textContent = `${index + 1} / ${slides.length} — ${slide.button.parentElement.querySelector("figcaption")?.textContent || slide.label}`;
             modal.showModal();
           });
         });
