@@ -16,6 +16,7 @@
 <link href="css/case-study.css" rel="stylesheet"/>
 <link rel="stylesheet" href="css/language-switch.css">
 <script crossorigin="anonymous" src="https://kit.fontawesome.com/9ac0252936.js"></script>
+<link rel="stylesheet" href="assets/meow/story.css">
 </head>
 <body class="case-page new-ux-page" id="body" style="--project-accent: #d9c9fc;">
 <a class="visually-hidden-focusable" href="#main-content">Skip to content</a>
@@ -53,14 +54,12 @@
 <i aria-hidden="true" class="bi bi-arrow-left"></i> Back to works
         </a>
 <div class="case-hero-grid">
-<div class="case-visual ux-hero-visual" data-reveal="">
-<div aria-label="Original abstract illustration representing engagement, fidelity and loyalty, without depicting real campaign screens" class="ux-hero-composition" role="img">
-<div aria-hidden="true" class="ux-hero-orbit ux-hero-orbit-one"></div>
-<div aria-hidden="true" class="ux-hero-orbit ux-hero-orbit-two"></div>
-<div class="ux-hero-tile ux-hero-tile-top"><span aria-hidden="true" class="ux-hero-mark">01</span><span>Engagement</span></div>
-<div class="ux-hero-tile ux-hero-tile-middle"><span aria-hidden="true" class="ux-hero-mark">02</span><span>Fidelity</span></div>
-<div class="ux-hero-tile ux-hero-tile-bottom"><span aria-hidden="true" class="ux-hero-mark">03</span><span>Loyalty</span></div>
+<div class="case-visual" data-reveal="">
+<div class="case-device-card">
+<img src="assets/meow/meow-hero.webp" alt="Meow · Promoción activa · 50 % de descuento" loading="eager" fetchpriority="high"/>
 </div>
+<span class="case-floating-label label-one">UX / CRO</span>
+<span class="case-badge">Case Study</span>
 </div>
 <div class="case-copy" data-reveal="">
 <p class="section-kicker">UX Strategy</p>
@@ -70,7 +69,7 @@
 <p>This portfolio interpretation uses original, conceptual graphics instead of client screens, internal flows or proprietary campaign documentation.</p>
 </div>
 <div class="case-actions">
-<a class="case-action case-action-primary" href="#overview">Explore the approach <i aria-hidden="true" class="bi bi-arrow-down-right"></i></a>
+<a class="case-action case-action-primary" href="#meow">Explore the approach <i aria-hidden="true" class="bi bi-arrow-down-right"></i></a>
 </div>
 </div>
 </div>
@@ -89,6 +88,37 @@
 </dl>
 </div>
 </div>
+
+<div id="meow" aria-label="Meow · CRO" role="region">
+
+<!-- problema -->
+<section id="problema" class="ux-content-section ux-section-soft"><div class="container">
+<h2 class="ux-section-heading featurette-heading"><span data-meow-es="Gané el descuento. ¿Cómo lo uso?">I won the discount. How do I use it?</span></h2>
+<p class="ux-section-intro"><span data-meow-es="Diseñé Meow, una campaña móvil ficticia para lanzar un teclado de edición limitada. Al probar el recorrido ganador, recibí un 50 % de descuento. Toqué «Finalizar» y volví al inicio.">I designed Meow, a fictional mobile campaign for a limited-edition keyboard. When I tried the winning path, I got 50% off. I tapped “Finish” and landed back on the home screen.</span></p>
+<p class="ux-section-intro"><span data-meow-es="Para usar el premio tenía que salir de la campaña y buscar un correo. ¿Qué pasaba con las ganas de comprar en ese intervalo?">To redeem my prize, I had to leave the campaign and find an email. What happened to my intent to buy in that gap?</span></p>
+
+</div></section>
+
+<!-- oportunidad -->
+<section id="oportunidad" class="ux-content-section"><div class="container">
+<div class="pair"><div><h2 class="ux-section-heading featurette-heading"><span data-meow-es="¿Qué se puede mejorar?">What could work better?</span></h2>
+<p class="ux-section-intro"><span data-meow-es="Revisé el recorrido desde la perspectiva de quien acaba de ganar. La pantalla celebra el premio, pero deja abiertas tres preguntas.">I reviewed the journey from the winner’s perspective. The screen celebrates the prize but leaves three questions open.</span></p>
+</div><div><ul class="steps"><li><span data-meow-es="¿En qué producto puedo usar el descuento?">Which product qualifies?</span></li>
+<li><span data-meow-es="¿Cuánto voy a pagar y hasta cuándo es válido?">How much will I pay and when does it expire?</span></li>
+<li><span data-meow-es="Si cierro esta pantalla, ¿cómo recupero el premio?">If I close this screen, how do I get my prize back?</span></li>
+</ul></div></div>
+</div></section>
+
+<!-- criterios -->
+<section id="criterios" class="ux-content-section"><div class="container">
+<div class="pair"><div><ul class="steps"><li><span data-meow-es="Al participar, entender si el código fue aceptado.">On entry, know whether the code was accepted.</span></li>
+<li><span data-meow-es="Al recibir el resultado, saber qué hacer después.">On seeing the result, know what to do next.</span></li>
+<li><span data-meow-es="Al volver, poder retomar la compra.">On returning, be able to resume the purchase.</span></li>
+</ul></div><div><h2 class="ux-section-heading featurette-heading"><span data-meow-es="¿Cómo conectar esos momentos?">How could those moments connect?</span></h2>
+<p class="ux-section-intro"><span data-meow-es="Separé las decisiones que dependen de la campaña de las que toma la persona. La fecha determina si puede participar. El resultado determina qué necesita a continuación.">I separated campaign rules from user decisions. The date determines whether someone can enter. The result shapes what they need next.</span></p>
+</div></div>
+</div></section>
+
 <div class="ux-content-section ux-section-soft" id="challenge">
 <div class="container">
 <div class="ux-text-grid">
@@ -201,10 +231,7 @@
 <p>Refine experience ideas as the platform enables new interactions and campaign possibilities.</p>
 </article>
 </div>
-<div class="ux-decision-card">
-<h3>Where flows and low-fidelity thinking fit</h3>
-<p>Flow mapping helps reason through possible journeys; low-fidelity exploration helps translate that logic into understandable interactions. Here, both are explained through original, abstract visuals rather than confidential design artifacts.</p>
-</div>
+
 </div>
 </div>
 <div class="ux-content-section ux-section-soft" id="evolution">
@@ -221,6 +248,98 @@
 <p class="ux-cascade-caption">Illustrative relationship, not a documented delivery timeline or internal platform roadmap.</p>
 </div>
 </div>
+
+<!-- medicion -->
+<section id="medicion" class="ux-content-section"><div class="container">
+<h2 class="ux-section-heading featurette-heading"><span data-meow-es="¿Por qué medir el canje por separado?">Why measure redemption separately?</span></h2>
+<p class="ux-section-intro"><span data-meow-es="Quien participa y no gana también completa el recorrido. Para evaluar la compra, contaría solo a quienes recibieron el descuento. Estas cifras ilustran el método.">People who enter without winning still complete the journey. To assess purchases, I would count only those who received a discount. These figures illustrate the method.</span></p>
+<div class="pair"><div><p class="ux-section-intro"><span data-meow-es="En esta simulación, 700 personas ven el resultado y 70 ganan. Si 14 compran con el descuento, el canje es del 20 %. El dato por sí solo no explica por qué las otras 56 no compraron.">In this example, 700 people see the result and 70 win. If 14 buy with the discount, redemption is 20%. That figure alone cannot explain why the other 56 did not purchase.</span></p>
+</div><div><div class="bars"><small><span data-meow-es="Simulación · personas únicas">Simulation · unique people</span></small><b style="width:100%"><span data-meow-es="1000 · Inician">1000 · Start</span></b><b style="width:80%"><span data-meow-es="800 · Envían el código">800 · Submit code</span></b><b style="width:70%"><span data-meow-es="700 · Ven el resultado">700 · See result</span></b><div><span data-meow-es="Canje simulado   ">Simulated redemption   </span><strong>14 / 70 = 20 %</strong></div></div></div></div>
+</div></section>
+
+<!-- flujo -->
+<section id="flujo" class="ux-content-section ux-section-soft"><div class="container">
+<h2 class="ux-section-heading featurette-heading"><span data-meow-es="Una campaña, distintos recorridos">One campaign, different journeys</span></h2>
+<p class="ux-section-intro"><span data-meow-es="El mapa distingue la espera antes del lanzamiento, la participación y el cierre. Durante la campaña, analicé cada ruta desde el ingreso del código hasta el resultado para entender dónde termina el recorrido ganador.">The map separates prelaunch, live entry and closure. During the campaign I traced each path from code entry to its outcome, focusing on where the winning path ends.</span></p>
+<button class="fr" data-view="0"><img alt="Full journey" data-es-alt="Flujo completo" src="assets/meow/0.webp"/><span><span data-meow-es="↗ Ampliar flujo">↗ Expand flow</span></span></button>
+</div></section>
+
+<!-- meow-screens -->
+<section id="meow-screens" class="ux-content-section"><div class="container">
+<h2 class="ux-section-heading featurette-heading"><span data-meow-es="El prototipo original">The original prototype</span></h2>
+<p class="ux-section-intro"><span data-meow-es="Explora los nueve estados de la campaña. En la pantalla 5, observa qué acción ofrece el botón después de ganar.">Explore the nine campaign states. On screen 5, look at the action offered after winning.</span></p>
+<div class="case-prototype-gallery-wrap">
+<div class="case-prototype-gallery">
+<div class="case-gallery-top">
+<h3 class="case-gallery-heading"><span data-meow-es="Explora el prototipo">Explore the prototype</span></h3>
+<p class="case-gallery-hint"><span data-meow-es="Desliza o usa las flechas. Selecciona una pantalla para ampliarla.">Swipe or use the arrows. Select a screen to enlarge it.</span></p>
+</div>
+<div class="case-gallery-track rail" role="region" tabindex="0" aria-label="Meow screens" data-es-aria-label="Pantallas de Meow">
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="1"><img alt="Prelaunch" data-es-alt="Prelanzamiento" height="844" src="assets/meow/1.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="01 · Prelanzamiento">01 · Prelaunch</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="2"><img alt="Live promotion" data-es-alt="Promoción activa" height="844" src="assets/meow/2.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="02 · Promoción activa">02 · Live promotion</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="3"><img alt="Entry code" data-es-alt="Código de participación" height="844" src="assets/meow/3.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="03 · Código de participación">03 · Entry code</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="4"><img alt="Submitting" data-es-alt="Envío en curso" height="844" src="assets/meow/4.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="04 · Envío en curso">04 · Submitting</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="5"><img alt="Discount won" data-es-alt="Descuento ganado" height="844" src="assets/meow/5.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="05 · Descuento ganado">05 · Discount won</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="6"><img alt="Another chance" data-es-alt="Nueva oportunidad" height="844" src="assets/meow/6.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="06 · Nueva oportunidad">06 · Another chance</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="7"><img alt="Technical error" data-es-alt="Error técnico" height="844" src="assets/meow/7.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="07 · Error técnico">07 · Technical error</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="8"><img alt="Entry limit" data-es-alt="Límite de intentos" height="844" src="assets/meow/8.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="08 · Límite de intentos">08 · Entry limit</span></figcaption>
+</figure>
+<figure class="case-gallery-slide">
+<button type="button" class="case-gallery-image-button" data-view="9"><img alt="Campaign closed" data-es-alt="Cierre" height="844" src="assets/meow/9.webp" width="390"/></button>
+<figcaption class="case-gallery-caption"><span data-meow-es="09 · Cierre">09 · Campaign closed</span></figcaption>
+</figure>
+</div>
+<div class="case-gallery-controls">
+<button type="button" class="case-gallery-arrow" aria-label="Previous" data-es-aria-label="Anterior" data-step="-1">←</button>
+<output class="case-gallery-progress" aria-live="polite">1 / 9</output>
+<button type="button" class="case-gallery-arrow" aria-label="Next" data-es-aria-label="Siguiente" data-step="1">→</button>
+</div></div></div></div></section>
+<!-- propuesta -->
+<section id="propuesta" class="ux-content-section ux-section-soft"><div class="container">
+<h2 class="ux-section-heading featurette-heading"><span data-meow-es="Del premio a la compra">From winning to checkout</span></h2>
+<p class="ux-section-intro"><span data-meow-es="Mi propuesta es reemplazar «Finalizar» por «Usar mi descuento». El correo queda como una segunda vía para quien prefiera comprar después. Compara las dos acciones.">I would replace “Finish” with “Use my discount” and keep email as a second way back for anyone who prefers to buy later. Compare the two actions.</span></p>
+<div class="test pair"><div><p class="ux-section-intro"><span data-meow-es="Probaría si ofrecer un acceso directo al producto aumenta las compras con descuento. Mantendría el mismo correo, precio y plazo en ambas variantes.">I would test whether a direct path to the product increases discounted purchases. Both variants would keep the same email, price and expiry date.</span></p><div class="tools">
+<button data-test="0">A · Original</button>
+<button data-test="1"><span data-meow-es="B · Propuesta">B · Proposed</span></button></div></div><aside aria-live="polite"><div data-result="0"><strong><span data-meow-es="Finalizar">Finish</span></strong><span data-meow-es="El botón vuelve al inicio. Para recuperar el beneficio, la persona tiene que consultar el correo.">The button returns to the hub. Winners need to check their email to retrieve the offer.</span></div><div data-result="1" hidden=""><strong><span data-meow-es="Usar mi descuento">Use my discount</span></strong><span data-meow-es="El botón lleva al teclado con el beneficio aplicado. Antes de pagar, la persona ve el precio final y la vigencia.">The button opens the keyboard page with the discount applied. The customer sees the final price and expiry before checkout.</span></div></aside></div>
+
+
+
+</div></section>
+
+<!-- validacion -->
+<section id="validacion" class="ux-content-section"><div class="container">
+<!-- Decisión -->
+
+<h2 class="ux-section-heading featurette-heading"><span data-meow-es="Qué definiría el éxito">How I would decide</span></h2><p class="ux-section-intro"><span data-meow-es="Asignaría al azar a cada ganador una variante estable y mediría qué porcentaje completa una compra con el descuento antes del vencimiento, incluido el acceso desde el correo. Compararía grupos con el mismo tiempo disponible para canjear.">I would randomly assign each winner to a persistent variant and measure the share completing a discounted purchase before expiry, including purchases from email. I would compare groups with equal time to redeem.</span></p><p class="ux-section-intro"><span data-meow-es="Antes de la prueba corregiría en ambas versiones los mensajes sobre códigos vencidos y avisos de lanzamiento fuera de contexto. Solo recomendaría B si aumenta el canje con evidencia suficiente y sin elevar los errores al aplicar el descuento.">Before testing, I would correct stale code and launch messages in both versions. I would recommend B only with sufficient evidence of higher redemption and no increase in discount errors.</span></p><small><span data-meow-es="Campaña ficticia · Prototipos propios · Sin resultados de producción">Fictional campaign · Original prototypes · No production results</span></small>
+</div></section>
+<dialog><nav>
+<button data-act="prev">←</button>
+<button data-act="zoom">Zoom +</button>
+<button data-act="next">→</button>
+<button data-act="close"><span data-meow-es="Cerrar">Close</span></button></nav><div><img alt=""/></div></dialog></div>
 <div class="ux-content-section" id="outcomes">
 <div class="container">
 <h2 class="ux-section-heading featurette-heading">A strategic, platform-aware UX mindset</h2>
@@ -251,5 +370,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="js/case-study.js"></script>
 <script src="js/i18n.js"></script>
+<script src="assets/meow/story.js"></script>
 </body>
 </html>
+
