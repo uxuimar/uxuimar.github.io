@@ -70,3 +70,9 @@ body article.ux-cascade-card:nth-of-type(even) .ux-cascade-symbol{background:#d9
   margin: 0;
   padding-block: var(--section-y, clamp(4.25rem, 7vw, 6.5rem));
 }
+
+/* Separate each concluding paragraph from the component it explains. */
+#meow #medicion .ux-process-grid + .ux-section-intro,
+#meow #propuesta .test + .ux-section-intro {
+  margin-top: clamp(1.5rem, 2.5vw, 2rem);
+}
